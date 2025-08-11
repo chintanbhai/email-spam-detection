@@ -1,0 +1,124 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "text": "Congratulations! You have won $1,000,000 in our lottery. Click here to claim your prize immediately. Send your bank details to receive the money.",
+      "expected_class": 1,
+      "description": "Fraudulent lottery scam"
+    },
+    {
+      "id": 2,
+      "text": "Dear valued customer, Your account has been suspended due to suspicious activity. Please verify your identity by clicking the link below. Urgent action required.",
+      "expected_class": 1,
+      "description": "Phishing attempt"
+    },
+    {
+      "id": 3,
+      "text": "Meeting reminder: Team standup tomorrow at 9:00 AM. Please prepare your updates on the current project status.",
+      "expected_class": 0,
+      "description": "Legitimate work email"
+    },
+    {
+      "id": 4,
+      "text": "You have been selected for a special offer! Limited time only. Send your credit card information to claim your exclusive discount.",
+      "expected_class": 1,
+      "description": "Fraudulent offer"
+    },
+    {
+      "id": 5,
+      "text": "Hi John, Thanks for your email regarding the project proposal. I've reviewed the documents and they look good. Let's schedule a call to discuss the next steps.",
+      "expected_class": 0,
+      "description": "Legitimate business email"
+    },
+    {
+      "id": 6,
+      "text": "URGENT: Your bank account has been compromised. Immediate action required. Click here to secure your account and prevent unauthorized access.",
+      "expected_class": 1,
+      "description": "Bank phishing scam"
+    },
+    {
+      "id": 7,
+      "text": "Project update: The new feature has been deployed successfully. All tests are passing. The team did a great job meeting the deadline.",
+      "expected_class": 0,
+      "description": "Legitimate project update"
+    },
+    {
+      "id": 8,
+      "text": "You are the lucky winner of our sweepstakes! You have won a luxury car worth $50,000. Send your personal information to claim your prize.",
+      "expected_class": 1,
+      "description": "Fraudulent sweepstakes"
+    },
+    {
+      "id": 9,
+      "text": "Invoice #12345 has been generated for your recent purchase. Please review the attached invoice and process payment within 30 days.",
+      "expected_class": 0,
+      "description": "Legitimate invoice"
+    },
+    {
+      "id": 10,
+      "text": "Your package has been delivered successfully. Tracking number: TRK123456789. Thank you for choosing our service.",
+      "expected_class": 0,
+      "description": "Legitimate delivery notification"
+    },
+    {
+      "id": 11,
+      "text": "You have inherited $5,000,000 from a distant relative. Contact us immediately to claim your inheritance. Send your bank account details.",
+      "expected_class": 1,
+      "description": "Inheritance scam"
+    },
+    {
+      "id": 12,
+      "text": "Your password will expire in 24 hours. Click here to reset it immediately. Failure to do so will result in account suspension.",
+      "expected_class": 1,
+      "description": "Password reset scam"
+    },
+    {
+      "id": 13,
+      "text": "Weekly newsletter: Check out our latest blog posts about machine learning and data science. New tutorials available.",
+      "expected_class": 0,
+      "description": "Legitimate newsletter"
+    },
+    {
+      "id": 14,
+      "text": "You have been selected for a job interview. Please send your resume and personal information including social security number.",
+      "expected_class": 1,
+      "description": "Job scam"
+    },
+    {
+      "id": 15,
+      "text": "Thank you for your order #ORD789. Your items have been shipped and will arrive within 3-5 business days.",
+      "expected_class": 0,
+      "description": "Legitimate order confirmation"
+    },
+    {
+      "id": 16,
+      "text": "Your computer has been infected with a virus. Download our antivirus software immediately to protect your data.",
+      "expected_class": 1,
+      "description": "Fake antivirus scam"
+    },
+    {
+      "id": 17,
+      "text": "Team lunch this Friday at 12:30 PM. Please RSVP by Thursday. We'll be ordering from the new Italian restaurant.",
+      "expected_class": 0,
+      "description": "Legitimate team event"
+    },
+    {
+      "id": 18,
+      "text": "You have won a free iPhone 15! Click here to claim your prize. Limited time offer. Send your address and phone number.",
+      "expected_class": 1,
+      "description": "Free prize scam"
+    },
+    {
+      "id": 19,
+      "text": "Your subscription has been renewed successfully. You will be charged $29.99 on your next billing cycle.",
+      "expected_class": 0,
+      "description": "Legitimate subscription notice"
+    },
+    {
+      "id": 20,
+      "text": "Your account has been locked due to multiple failed login attempts. Click here to unlock your account immediately.",
+      "expected_class": 1,
+      "description": "Account lock scam"
+    }
+  ]
+} 
